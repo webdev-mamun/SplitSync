@@ -45,3 +45,7 @@ merchants, not just Plus.
 instructions as of the last manual sync. When the claude.ai Project is updated in a Cowork/chat
 session with access to this repo, both files should be refreshed there — there's no automatic
 propagation in either direction.
+
+## Template guidance
+
+@AGENTS.md
