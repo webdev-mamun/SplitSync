@@ -10,7 +10,7 @@ repo root. Read it before any non-trivial build task — don't re-decide things 
 
 ## What SplitSync Is
 
-A Shopify app (Remix template) that splits a multi-option product into separate standalone
+A Shopify app (React Router 7 template — Shopify's `reactRouter` scaffold, formerly Remix) that splits a multi-option product into separate standalone
 products, and combines previously-split products back into one listing. Merchant chooses which
 option(s) to split on, per product, per action — not a fixed mode. Distribution: private/custom
 app first, public Shopify App Store listing later — so architecture must work for non-Plus
@@ -18,7 +18,7 @@ merchants, not just Plus.
 
 ## How to work in this repo
 
-- Build directly from `SplitSync_Project_Knowledge.md` (Remix/Node code, Admin GraphQL mutations,
+- Build directly from `SplitSync_Project_Knowledge.md` (React Router/Node code, Admin GraphQL mutations,
   Liquid theme app blocks, Prisma schema, etc.) rather than re-deciding settled questions.
 - If a task touches something that doc's "Open / Not Yet Decided" section marks unresolved, say so
   plainly — don't silently pick an answer while coding, and don't guess when asked. Flag it and

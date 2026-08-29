@@ -15,7 +15,7 @@ Whatever options aren't chosen for splitting stay bundled as variants within eac
 ## Distribution & Stack
 
 - Distribution: private/custom app first (for own use / clients), public Shopify App Store listing later.
-- Backend: Shopify Remix app template (official scaffold).
+- Backend: Shopify's official app scaffold. As of CLI `@shopify/create-app@4.7.0` this template is named `reactRouter`, not `remix` — Shopify moved the scaffold to React Router 7 (Remix v3 was released as React Router). Same lineage as the original decision; only the template name and router package changed. Scaffold with `npm init @shopify/app@latest -- --template reactRouter --flavor typescript`.
 - Because the eventual goal is the public App Store, architecture decisions below assume the app must work for non-Plus merchants, not just Shopify Plus stores.
 
 ## Coding Tools & Standards
